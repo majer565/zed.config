@@ -1,0 +1,183 @@
+{
+    "show_edit_predictions": false,
+    "show_completion_documentation": false,
+    "inline_code_actions": false,
+    "disable_ai": false,
+    "features": {
+        "edit_prediction_provider": "zed",
+    },
+    "auto_signature_help": false,
+    "window_decorations": "client",
+    "use_system_window_tabs": false,
+    "centered_layout": {
+        "right_padding": 0.1,
+        "left_padding": 0.1,
+    },
+    "bottom_dock_layout": "contained",
+    "preview_tabs": {
+        "enable_preview_from_file_finder": false,
+        "enabled": true,
+    },
+    "title_bar": {
+        "show_onboarding_banner": false,
+        "show_project_items": false,
+        "show_branch_name": true,
+        "show_user_menu": false,
+        "show_user_picture": false,
+        "show_menus": false,
+        "show_sign_in": true,
+        "show_branch_icon": false,
+    },
+    "debugger": {
+        "button": true,
+    },
+    "search": {
+        "button": true,
+    },
+    "diagnostics": {
+        "inline": {
+            "padding": 4,
+            "enabled": true,
+        },
+        "button": true,
+    },
+
+    "show_whitespaces": "selection",
+    "hard_tabs": false,
+    "tab_size": 4,
+    "toolbar": {
+        "selections_menu": true,
+        "quick_actions": false,
+        "breadcrumbs": true,
+    },
+    "minimap": {
+        "thumb": "always",
+        "show": "never",
+    },
+    "excerpt_context_lines": 2,
+    "expand_excerpt_lines": 5,
+    "telemetry": {
+        "diagnostics": false,
+        "metrics": false,
+    },
+    "redact_private_values": false,
+    "use_system_prompts": true,
+    "use_system_path_prompts": true,
+    "restore_on_startup": "last_workspace",
+    "outline_panel": {
+        "expand_outlines_with_depth": 100,
+        "indent_size": 10.0,
+        "file_icons": true,
+        "default_width": 300.0,
+
+        "indent_guides": {
+            "show": "never",
+        },
+    },
+    "project_panel": {
+        "auto_reveal_entries": true,
+        "button": true,
+        "indent_size": 20.0,
+        "git_status": true,
+        "folder_icons": true,
+        "file_icons": true,
+        "entry_spacing": "standard",
+        "hide_gitignore": false,
+        "dock": "right",
+
+        "default_width": 300,
+        "hide_root": true,
+        "auto_fold_dirs": false,
+        "starts_open": false,
+        "sticky_scroll": false,
+        "scrollbar": {
+            "show": "never",
+        },
+        "indent_guides": {
+            "show": "never",
+        },
+    },
+    "ui_font_weight": 500.0,
+    "ui_font_family": "JetBrainsMono Nerd Font",
+    "buffer_line_height": "standard",
+    "buffer_font_weight": 450.0,
+    "on_last_window_closed": "quit_app",
+    "when_closing_with_no_tabs": "platform_default",
+    "icon_theme": "Colored Zed Icons Theme Dark",
+    "base_keymap": "VSCode",
+    "ui_font_size": 14.0,
+    "buffer_font_size": 14.0,
+    "theme": {
+        "mode": "dark",
+        "light": "One Light",
+        "dark": "JetBrains New Dark",
+    },
+    "theme_overrides": {
+        "Aura Dark": {
+            "border.variant": "#15141C",
+            "border": "#15141C",
+            "title_bar.background": "#15141C",
+            "panel.background": "#15141C",
+            "panel.focused_border": "#4E466E",
+            "players": [
+                {
+                    "cursor": "#BD9DFF",
+                },
+            ],
+            "syntax": {
+                "comment": {
+                    "font_style": "italic",
+                },
+                "comment.doc": {
+                    "font_style": "italic",
+                },
+            },
+        },
+        "JetBrains New Dark": {
+            // "border.variant": "#1e1f22",
+            // "border": "#1e1f22",
+            "title_bar.background": "#1e1f22",
+            "panel.background": "#1e1f22",
+        },
+    },
+    "git_panel": {
+        "dock": "right",
+    },
+    "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+    "scrollbar": {
+        "show": "never",
+    },
+    // Only show error on tab
+    "tabs": {
+        "show_close_button": "hover",
+        "activate_on_close": "history",
+        "close_position": "right",
+        "file_icons": true,
+        "git_status": true,
+        "show_diagnostics": "all",
+    },
+    "inlay_hints": {
+        "show_background": false,
+        "show_other_hints": false,
+        "show_parameter_hints": false,
+        "show_type_hints": false,
+        "show_value_hints": false,
+        "enabled": false,
+    },
+    // Use zed commit editor
+    "terminal": {
+        "button": true,
+        "cursor_shape": "bar",
+        "font_family": "JetBrainsMono Nerd Font Mono",
+        "env": {
+            "EDITOR": "zed --wait",
+        },
+    },
+    // Vim settings
+    "vim_mode": true,
+    "relative_line_numbers": "enabled",
+
+    "tab_bar": {
+        "show": false,
+    },
+}
